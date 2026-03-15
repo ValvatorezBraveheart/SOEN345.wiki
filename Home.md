@@ -1,6 +1,6 @@
-# Project Documentation: Cloud-based Ticket Reservation Application
+# Project Documentation: Firebase Ticket Reservation Application
 
-This documentation is structured to align with the SOEN 345 Assessment Rubric to demonstrate full compliance with software testing, design, and quality assurance standards.
+This documentation is for SOEN 345 project Rubric to demonstrate full compliance with software testing, design, and quality assurance standards.
 
 ## 1. Requirements Analysis & System Design 
 * **[Requirements Analysis](Requirements-Analysis)**: Comprehensive identification and justification of all functional and non-functional requirements.
