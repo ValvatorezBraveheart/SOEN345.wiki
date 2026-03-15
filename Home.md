@@ -1,6 +1,6 @@
 # Project Documentation: Firebase Ticket Reservation Application
 
-This documentation is for SOEN 345 project Rubric to demonstrate full compliance with software testing, design, and quality assurance standards.
+This documentation is structured to align with the SOEN 345 Assessment Rubric to demonstrate full compliance with software testing, design, and quality assurance standards.
 
 ## 1. Requirements Analysis & System Design 
 * **[Requirements Analysis](Requirements-Analysis)**: Comprehensive identification and justification of all functional and non-functional requirements.
@@ -15,5 +15,11 @@ This documentation is for SOEN 345 project Rubric to demonstrate full compliance
 * **[Test Case Documentation](Test-Case-Documentation)**: Structured test cases including inputs, expected results, actual outcomes, and execution screenshots.
 * **[Tools & DevOps](Tools-and-DevOps)**: Documentation of professional tool usage for Continuous Integration (GitHub Actions), Version Control (GitHub), and Team Collaboration.
 
+## 4. Professional Report Quality 
+* **[Structure & Organization](Structure-Organization)**: Overview of professional formatting, logical flow, Table of Contents, and references.
+* **[Technical Writing & Documentation Depth](Technical-Writing)**: High-quality documentation featuring clear, concise language with in-depth explanations and justifications.
 
-
+## 5. Team Management & Administration
+* **[Software Development Method](Software-Development-Method)**: Identification of the adopted lifecycle (e.g., Scrum/XP) and detailed development stages.
+* **[Team Structure & Contributions](Team-Structure)**: Overview of the team members and evidence of equal contribution to the project.
+* **[Academic Integrity & Compliance](Compliance)**: Adherence to Concordia University plagiarism policies.
