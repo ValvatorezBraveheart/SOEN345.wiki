@@ -1,7 +1,7 @@
 
-# Project Documentation: Cloud-based Ticket Reservation Application
+# Project Documentation: SOEN 345 FireBase Ticket Reservation Application
 
-Welcome to the official documentation for the SOEN 345 Group Project (Winter 2026). This system is a professional ticket booking solution for events such as movies, concerts, travel, and sports.
+This system is a professional ticket booking solution for events such as movies, concerts, travel, and sports.
 
 ## 1. Project Foundation
 * **[Intended Users](Intended-Users)**: Detailed profiles for Customers (end users) and Event Organizers/Administrators.
