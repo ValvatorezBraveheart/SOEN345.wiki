@@ -15,7 +15,5 @@ This documentation is for SOEN 345 project Rubric to demonstrate full compliance
 * **[Test Case Documentation](Test-Case-Documentation)**: Structured test cases including inputs, expected results, actual outcomes, and execution screenshots.
 * **[Tools & DevOps](Tools-and-DevOps)**: Documentation of professional tool usage for Continuous Integration (GitHub Actions), Version Control (GitHub), and Team Collaboration.
 
-## 4. Professional Report Quality 
-* **[Structure & Organization](Structure-Organization)**: Overview of professional formatting, logical flow, Table of Contents, and references.
-* **[Technical Writing & Depth](Technical-Writing)**: High-quality documentation featuring clear, concise, and professional language with in-depth explanations and justifications.
+
 
