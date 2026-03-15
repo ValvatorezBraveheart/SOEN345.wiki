@@ -1,4 +1,3 @@
-INDEX FOR SOEN 345 DOCUMENTATION
 
 # Project Documentation: Cloud-based Ticket Reservation Application
 
@@ -23,7 +22,3 @@ Welcome to the official documentation for the SOEN 345 Group Project (Winter 202
 * **[Test Case Documentation](Test-Cases)**: Structured tables with inputs, expected results, and execution screenshots.
 * **[CI/CD & Version Control](Tooling)**: Implementation details for GitHub Actions and branching strategies.
 
-## 5. Project Administration
-* **[Team Structure](Team-Structure)**: Overview of the five-member team and proof of equal contribution.
-* **[Compliance & Academic Integrity](Compliance)**: Adherence to Concordia University plagiarism rules.
-* **[Project Timeline](Timeline)**: Record of bi-weekly progress reports and the final April 7th deadline.
