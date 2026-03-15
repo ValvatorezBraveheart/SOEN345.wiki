@@ -18,8 +18,3 @@ This documentation is structured to align with the SOEN 345 Assessment Rubric to
 ## 4. Professional Report Quality 
 * **[Structure & Organization](Structure-Organization)**: Overview of professional formatting, logical flow, Table of Contents, and references.
 * **[Technical Writing & Documentation Depth](Technical-Writing)**: High-quality documentation featuring clear, concise language with in-depth explanations and justifications.
-
-## 5. Team Management & Administration
-* **[Software Development Method](Software-Development-Method)**: Identification of the adopted lifecycle (e.g., Scrum/XP) and detailed development stages.
-* **[Team Structure & Contributions](Team-Structure)**: Overview of the team members and evidence of equal contribution to the project.
-* **[Academic Integrity & Compliance](Compliance)**: Adherence to Concordia University plagiarism policies.
