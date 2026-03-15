@@ -1,5 +1,5 @@
 
-# Project Documentation: SOEN 345 FireBase Ticket Reservation Application
+# Project Documentation: SOEN 345 Firebase Ticket Reservation Application
 
 This system is a professional ticket booking solution for events such as movies, concerts, travel, and sports.
 
