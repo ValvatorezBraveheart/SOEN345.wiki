@@ -58,5 +58,8 @@ To meet the project criteria for comprehensive documentation, the following diag
 * **Core Classes**: `User`, `Customer`, `Admin`, `Event`, `Reservation`, and `NotificationService`.
 * **Relationships**: A `User` can have multiple `Reservations`; an `Admin` can manage multiple `Events`.
 
+
+<img width="872" height="652" alt="ClassDiagram (1)" src="https://github.com/user-attachments/assets/6a0042f8-382d-4924-9945-6230b6b5ce6f" />
+
 ### Sequence Diagram: Event Reservation
 * **Flow**: Illustrates the step-by-step interaction from the `User` clicking "Register" on the `EventDetailActivity`, through the `FirebaseSDK` transaction logic, to the final confirmation update in `Firestore`.
