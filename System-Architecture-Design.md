@@ -63,3 +63,5 @@ To meet the project criteria for comprehensive documentation, the following diag
 
 ### Sequence Diagram: Event Reservation
 * **Flow**: Illustrates the step-by-step interaction from the `User` clicking "Register" on the `EventDetailActivity`, through the `FirebaseSDK` transaction logic, to the final confirmation update in `Firestore`.
+
+<img width="1132" height="1406" alt="SequenceDiagram" src="https://github.com/user-attachments/assets/06400fef-7798-47d2-97a7-00ae58d888cc" />
