@@ -1,9 +1,7 @@
 All tests run automatically on every pull request via GitHub Actions CI.
 
 **CI Execution Links:**
-- [Unit Tests run](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962675480?pr=56)
-- [Integration Tests run](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962893118?pr=56)
-- [Full Test Results report (81 passed)](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962892942?pr=56)
+- [Tests run](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962675480?pr=56)
 
 > 81 = 33 integration tests + 48 unit test cases (parameterized tests each count individually in the JUnit XML report)
 
