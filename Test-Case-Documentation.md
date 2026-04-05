@@ -1,0 +1,60 @@
+All tests run automatically on every pull request via GitHub Actions CI.
+
+**CI Execution Links:**
+- [Unit Tests run (27 tests)](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962675480?pr=56)
+- [Integration Tests run (33 tests)](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962893118?pr=56)
+- [Full Test Results report (81 passed)](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962892942?pr=56)
+
+> 81 = 33 integration tests + 48 unit test cases (parameterized tests each count individually in the JUnit XML report)
+
+---
+
+## Test Types
+
+| Type | Location | Framework | Runs On |
+|---|---|---|---|
+| Unit | test | JUnit 5 + Mockito | JVM |
+| Integration | androidTest | JUnit 4 + AndroidJUnit4 | Android Emulator + Firestore Emulator |
+
+---
+
+## Unit Tests
+
+| Service | Test Cases |
+|---|---|
+| `UserLogInService` | Login success; wrong username; wrong password; Firestore error |
+| `UserRegisterService` | All required fields null/empty (×10 parameterized); missing email+phone (×4); success; duplicate username/email/phone |
+| `UserSearchEventService` | No filters; category only; location only; date only; all filters combined; success callback; failure callback |
+| `UserEventReserveService` | Null/empty userId or eventId (×4); already registered; event not found; user not found; success |
+| `UserEventCancelService` | Null reservationId; empty reservationId; success; Firestore error |
+| `AdminAddEventService` | Event fields null/empty (×12 parameterized); admin not found; user not admin; Firestore error; success |
+| `AdminEditEventService` | Event fields null/empty (×12 parameterized); success; Firestore error |
+| `AdminCancelEventService` | Null eventId; empty eventId; success; Firestore error |
+| `NotificationService` | SMS success; SMS failure; null phone; empty message |
+
+---
+
+## Integration Tests
+
+Integration tests seed real data into the Firestore emulator before each test and verify the actual Firestore state after each operation.
+
+| Service | Test Cases |
+|---|---|
+| `UserLogInService` | Login with correct credentials → correct User returned; wrong username → AuthenticationException; wrong password → AuthenticationException |
+| `UserRegisterService` | Valid user → document written and all fields verified in Firestore; missing fields → rejected; duplicate username/email/phone → rejected |
+| `AdminAddEventService` | Admin adds valid event → document verified in Firestore; non-existent adminId → SecurityException; customer role → SecurityException; invalid event → IllegalArgumentException |
+| `UserSearchEventService` | No filters returns all 3 seeded events; category filter returns 2; location filter returns 2; date filter returns 2 |
+| `UserEventReserveService` | Valid reservation → document written and verified; duplicate → IllegalStateException; non-existent event → IllegalArgumentException; non-existent user → IllegalArgumentException; null userId/eventId → IllegalArgumentException |
+| `UserEventCancelService` | Valid cancel → document deleted and verified gone; null/empty reservationId → IllegalArgumentException |
+| `AdminEditEventService` | Valid edit → Firestore document verified with updated field values; null name/null event → IllegalArgumentException |
+| `AdminCancelEventService` | Valid cancel → event document deleted and verified gone; null/empty eventId → IllegalArgumentException |
+
+---
+
+## Results Summary
+
+| Suite | Tests | Passed | Failed |
+|---|---|---|---|
+| Unit Tests | 48 | 48 | 0 |
+| Integration Tests | 33 | 33 | 0 |
+| **Total** | **81** | **81** | **0** |
