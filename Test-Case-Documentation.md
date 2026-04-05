@@ -4,6 +4,10 @@ All tests run automatically on every pull request via GitHub Actions CI.
 - [Tests run](https://github.com/ValvatorezBraveheart/SOEN345/actions/runs/23987862750/job/69962675480?pr=56)
 
 > 81 = 33 integration tests + 48 unit test cases (parameterized tests each count individually in the JUnit XML report)
+<img width="1780" height="492" alt="Screenshot 2026-04-05 at 00 39 14" src="https://github.com/user-attachments/assets/9b6aee14-8bd8-4b8d-af01-281e48d8c54c" />
+<img width="1792" height="427" alt="Screenshot 2026-04-05 at 00 39 03" src="https://github.com/user-attachments/assets/30cb097d-ff3d-42b5-b039-eefc9af98d6f" />
+
+
 
 ---
 
