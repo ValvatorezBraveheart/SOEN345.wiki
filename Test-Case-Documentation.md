@@ -60,4 +60,4 @@ Integration tests seed real data into the Firestore emulator before each test an
 |---|---|---|---|
 | Unit Tests | 48 | 48 | 0 |
 | Integration Tests | 33 | 33 | 0 |
-| **Total** | **81** | **81** | **0** |
+| **Total** | **87** | **87** | **0** |
