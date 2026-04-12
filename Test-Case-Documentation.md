@@ -15,7 +15,7 @@ All tests run automatically on every pull request via GitHub Actions CI.
 
 | Type | Location | Framework | Runs On |
 |---|---|---|---|
-| Unit | test | JUnit 5 + Mockito | JVM |
+| Unit | test | JUnit 4 + Mockito | JVM |
 | Integration | androidTest | JUnit 4 + AndroidJUnit4 | Android Emulator + Firestore Emulator |
 
 ---
