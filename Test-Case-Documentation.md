@@ -33,6 +33,7 @@ All tests run automatically on every pull request via GitHub Actions CI.
 | `AdminEditEventService` | Event fields null/empty (×12 parameterized); success; Firestore error |
 | `AdminCancelEventService` | Null eventId; empty eventId; success; Firestore error |
 | `NotificationService` | SMS success; SMS failure; null phone; empty message |
+| `UserDeleteAccountService`| Delete account successfull; empty/null userId; Firestore error; No account found with given userId|
 
 ---
 
