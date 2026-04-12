@@ -2,6 +2,8 @@
 
 This documentation is structured to align with the SOEN 345 Assessment Rubric to demonstrate full compliance with software testing, design, and quality assurance standards.
 
+[Software Development Method](Software-Development-Method)
+
 ## 1. Requirements Analysis & System Design 
 * **[Requirements Analysis](Requirements-Analysis)**: Comprehensive identification and justification of all functional and non-functional requirements.
 * **[System Architecture & Design](System-Architecture-Design)**: Detailed documentation of the cloud-based architecture, Firebase Firestore database design, and UML diagrams (Use Case, Class, Sequence).
