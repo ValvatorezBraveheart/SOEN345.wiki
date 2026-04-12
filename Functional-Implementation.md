@@ -153,19 +153,6 @@ The admin event list is managed in `AdminManageEventsActivity`, which displays e
 Both methods accept a `NotificationCallback` that surfaces success or failure back to the calling Activity. The `SmsSender` interface on the service enables the SMS channel to be substituted with a mock in unit tests without touching any real Twilio API.
 
 **Key classes:** `NotificationService`, `ReserveEventActivity`
-
----
-
-## FR10 — User Profile Management
-
-**What it does:** A user can view and edit their own profile (name, email, phone).
-
-**Implementation:**
-
-`ProfileActivity` reads the current user from `UserSession.getInstance().getUser()` and displays their information. `EditProfileActivity` allows changes to be made and written back to `users/{userId}` in Firestore.
-
-**Key classes:** `ProfileActivity`, `EditProfileActivity`, `UserSession`
-
 ---
 
 ## Summary Table
@@ -181,4 +168,3 @@ Both methods accept a `NotificationCallback` that surfaces success or failure ba
 | FR7 | Admin Edit Event | `AdminEditEventService` | `events` |
 | FR8 | Admin Cancel Event | `AdminCancelEventService` | `events` |
 | FR9 | Notifications | `NotificationService` | — (external: Twilio, Gmail) |
-| FR10 | Profile Management | `ProfileActivity`, `EditProfileActivity` | `users` |
