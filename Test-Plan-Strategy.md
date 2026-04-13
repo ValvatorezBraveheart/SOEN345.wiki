@@ -143,6 +143,7 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
 
 ### E2E-02: Signup new customer and login
 
@@ -174,6 +175,7 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
 
 ### E2E-03: Filter events by category
 
@@ -203,6 +205,7 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
 
 ### E2E-04: Search events by date
 
@@ -230,6 +233,7 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
 
 ### E2E-05: Search events by location
 
@@ -257,6 +261,8 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
+
 ### E2E-06: Reserve an event
 
 **Preconditions**
@@ -282,6 +288,8 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
+
 ### E2E-07: View reserved ticket
 
 **Preconditions**
@@ -301,6 +309,8 @@ The E2E tests cover the following major application flows:
 
 **Status**
 - Passed
+
+---
 
 
 ### E2E-08: Cancel reservation
@@ -327,6 +337,7 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
 
 ### E2E-09: Admin creates event
 
@@ -352,6 +363,8 @@ The E2E tests cover the following major application flows:
 **Status**
 - Passed
 
+---
+
 ### E2E-10: Admin updates an event
 
 **Preconditions**
@@ -375,6 +388,8 @@ The E2E tests cover the following major application flows:
 
 **Status**
 - Passed
+
+---
 
 
 ### E2E-11: Admin cancels an event
