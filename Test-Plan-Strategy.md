@@ -91,3 +91,49 @@ In this project, integration tests live in androidTest and run on an Android emu
 
 - **`NotificationService`** — sends real SMS (Twilio) and email, which involves external paid APIs. This is not suitable for automated integration testing and is covered at the unit level only.
 - **UI / Activity flows** — testing Activities (login screen, dashboard, etc.) goes beyond integration testing scope and would fall under end-to-end (Espresso) testing, which is a separate effort.
+
+
+
+---
+
+
+## E2E Testing Plan
+
+### Objective
+The objective of end-to-end testing is to validate that the application works correctly from the user’s perspective by testing complete workflows across multiple screens and integrated components.
+
+### Scope
+The E2E tests cover the following major application flows:
+
+- User login
+- User signup
+- Dashboard browsing
+- Category-based event filtering
+- Event search by date and location
+- Event reservation
+- Ticket viewing
+- Reservation cancellation
+- Admin event creation
+- Admin event update
+- Admin event cancellation
+
+
+### Test Environment
+- Platform: Android
+- App ID: `com.example.soen345`
+- E2E Framework: Maestro
+- Backend: Firebase Firestore
+- Test Device: Android emulator 
+
+### Entry Criteria
+E2E testing begins when:
+- the app builds successfully
+- the main screens are accessible
+- Firebase is connected correctly
+- test accounts and sample events exist in the database
+
+### Exit Criteria
+E2E testing is considered complete when:
+- all critical user and admin flows have been executed
+- all test cases have documented results
+- no blocking defects remain in the tested flows
