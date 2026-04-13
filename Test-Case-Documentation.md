@@ -17,6 +17,8 @@ All tests run automatically on every pull request via GitHub Actions CI.
 |---|---|---|---|
 | Unit | test | JUnit 5 + Mockito | JVM |
 | Integration | androidTest | JUnit 4 + AndroidJUnit4 | Android Emulator + Firestore Emulator |
+| End-to-End Tests | maestro/flows | Maestro | Android Emulator + Maestro Studio |
+
 
 ---
 
@@ -54,7 +56,22 @@ Integration tests seed real data into the Firestore emulator before each test an
 
 ---
 
+## E2E Tests
 
+| Feature / Flow | Test Cases |
+|---|---|
+| `Authentication E2E` | Login success and dashboard opens |
+| `User Registration E2E` | Signup as customer; login with newly created account; navigate to profile; open delete account flow |
+| `Dashboard Category Filter E2E` | View concerts filter; view sports filter; view theaters filter; return to all events |
+| `Event Search E2E` | Search by date; search by location; open event from search results; return back to home |
+| `Event Reservation E2E` | Browse all events; open event details; reserve event with VIP ticket; redirect to Registered Events |
+| `Ticket Viewing E2E` | Open Tickets page; select reserved event; view My Ticket screen |
+| `Reservation Cancellation E2E` | Open registered event; cancel reservation; choose cancellation reason; confirm cancellation |
+| `Admin Create Event E2E` | Login as admin; open Manage Events; create new event with title, organizer, category, date, time, location, and description; publish event |
+| `Admin Edit Event E2E` | Login as admin; open Manage Events; select existing event; edit title, organizer, and location; update event |
+| `Admin Cancel Event E2E` | Login as admin; open Manage Events; select existing event; cancel event; return to Manage Events |
+
+---
 
 ## Results Summary
 
@@ -62,4 +79,5 @@ Integration tests seed real data into the Firestore emulator before each test an
 |---|---|---|---|
 | Unit Tests | 48 | 48 | 0 |
 | Integration Tests | 33 | 33 | 0 |
-| **Total** | **87** | **87** | **0** |
+| End-to-End Tests | 11 | 11 | 0 |
+| **Total** | **98** | **87** | **0** |
