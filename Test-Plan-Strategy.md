@@ -120,20 +120,7 @@ The E2E tests cover the following major application flows:
 
 ### Test Environment
 - Platform: Android
-- App ID: `com.example.soen345`
 - E2E Framework: Maestro
 - Backend: Firebase Firestore
 - Test Device: Android emulator 
 
-### Entry Criteria
-E2E testing begins when:
-- the app builds successfully
-- the main screens are accessible
-- Firebase is connected correctly
-- test accounts and sample events exist in the database
-
-### Exit Criteria
-E2E testing is considered complete when:
-- all critical user and admin flows have been executed
-- all test cases have documented results
-- no blocking defects remain in the tested flows
