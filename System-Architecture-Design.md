@@ -39,7 +39,6 @@ The system uses a document-collection model to organize data efficiently, suppor
     * `location`: String
     * `time`: Timestamp
     * `adminId`: Reference (Points to the creating admin)
-    * `attendeeCount`: Number (Current number of reserved spots)
 
 ### Reservations Collection
 * **Path**: `/reservations/{reservationId}`
