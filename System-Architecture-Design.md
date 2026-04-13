@@ -24,7 +24,9 @@ The system uses a document-collection model to organize data efficiently, suppor
 ### Users Collection
 * **Path**: `/users/{userId}`
 * **Fields**:
-    * `name`: String
+    * `fullname`: String
+    * `username`: String (Unique)
+    * `password`: String
     * `email`: String (Unique)
     * `phone`: String (Unique)
     * `role`: String (customer | admin)
